@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-11-29T07:32:52.917Z",
+ "geradoEm": "2026-11-30T19:02:52.866Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-10",
@@ -2766,6 +2766,75 @@
    "papa": "leo-xiv"
   },
   {
+   "id": "2026-11-30-plenaria-pciec",
+   "tipo": "encontro",
+   "data": "2026-11-30",
+   "horaRoma": "10:30",
+   "inicioUtc": "2026-11-30T09:30:00.000Z",
+   "titulo": {
+    "pt": "Aos participantes na sessão plenária do Pontifício Comité para os Congressos Eucarísticos Internacionais",
+    "es": "Participantes en la sesión plenaria del Comité Pontificio para los Congresos Eucarísticos Internacionales",
+    "en": "To the participants in the Plenary Assembly of the Pontifical Committee for International Eucharistic Congresses"
+   },
+   "local": {
+    "pt": "Sala do Consistório",
+    "es": "Sala del Consistorio",
+    "en": "Consistory Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/11/30/plenaria-pciec.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/11/30/plenaria-pciec.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/11/30/plenaria-pciec.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-11-30-capitolo-fabbrica-vicariato",
+   "tipo": "encontro",
+   "data": "2026-11-30",
+   "horaRoma": "11:00",
+   "inicioUtc": "2026-11-30T10:00:00.000Z",
+   "titulo": {
+    "pt": "Aos cónegos do Capítulo de São Pedro, ao pessoal da Fábrica de São Pedro e do Vicariato da Cidade do Vaticano",
+    "es": "Canónigos del Capítulo de San Pedro, personal de la Fabbrica di San Pietro y del Vicariato de la Ciudad del Vaticano",
+    "en": "To the Canons of the Chapter of Saint Peter, the Staff of the Fabric of Saint Peter and of the Vicariate of Vatican City"
+   },
+   "local": {
+    "pt": "Sala Clementina",
+    "es": "Sala Clementina",
+    "en": "Clementine Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/11/30/capitolo-fabbrica-vicariato.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/11/30/capitolo-fabbrica-vicariato.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/11/30/capitolo-fabbrica-vicariato.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-11-30-messaggio-sant-andrea",
+   "tipo": "mensagem",
+   "data": "2026-11-30",
+   "horaRoma": "12:00",
+   "inicioUtc": "2026-11-30T11:00:00.000Z",
+   "titulo": {
+    "pt": "Mensagem do Santo Padre a Sua Santidade Bartolomeu I, Patriarca Ecuménico, por ocasião da Festa de Santo André",
+    "es": "Mensaje del Santo Padre a Su Santidad Bartolomé I, Patriarca Ecuménico, con ocasión de la festividad de san Andrés",
+    "en": "Message of the Holy Father to His Holiness Bartholomew I, Ecumenical Patriarch, on the occasion of the Feast of Saint Andrew"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/11/30/messaggio-sant-andrea.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/11/30/messaggio-sant-andrea.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/11/30/messaggio-sant-andrea.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
    "id": "2026-12-2-udienza-generale",
    "tipo": "audiencia",
    "data": "2026-12-02",
@@ -2777,9 +2846,9 @@
     "en": "General Audience"
    },
    "local": {
-    "pt": null,
-    "es": "h.",
-    "en": "at  a.m."
+    "pt": "Sala Paulo VI",
+    "es": "Aula Pablo VI",
+    "en": "Paul VI Audience Hall"
    },
    "link": {
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/2/udienza-generale.html",
@@ -2877,6 +2946,29 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/9/udienza-generale.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/9/udienza-generale.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/9/udienza-generale.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-12-messa-guadalupe",
+   "tipo": "missa",
+   "data": "2026-12-12",
+   "horaRoma": "11:30",
+   "inicioUtc": "2026-12-12T10:30:00.000Z",
+   "titulo": {
+    "pt": "Virgem Maria de Guadalupe – Santa Missa",
+    "es": "Bienaventurada Virgen María de Guadalupe – Santa Misa",
+    "en": "Our Lady of Guadalupe – Holy Mass"
+   },
+   "local": {
+    "pt": "Paróquia de Nossa Senhora de Guadalupe e São Filipe na Via Aurelia, Roma",
+    "es": "Parroquia de Nuestra Señora de Guadalupe y San Felipe, Via Aurelia, Roma",
+    "en": "Parish of Our Lady of Guadalupe and St. Philip on Via Aurelia, Rome"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/12/messa-guadalupe.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/12/messa-guadalupe.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/12/messa-guadalupe.html"
    },
    "papa": "leo-xiv"
   },
