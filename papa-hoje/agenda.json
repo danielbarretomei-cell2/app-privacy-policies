@@ -1,981 +1,14 @@
 {
  "versao": 1,
- "geradoEm": "2026-11-30T19:02:52.866Z",
+ "geradoEm": "2026-12-01T02:14:37.663Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
-  "2026-10",
   "2026-11",
   "2026-12",
-  "2027-01"
+  "2027-01",
+  "2027-02"
  ],
  "eventos": [
-  {
-   "id": "2026-10-1-federazione-luterana",
-   "tipo": "encontro",
-   "data": "2026-10-01",
-   "horaRoma": "09:30",
-   "inicioUtc": "2026-10-01T07:30:00.000Z",
-   "titulo": {
-    "pt": "À Delegação da Federação Luterana Mundial",
-    "es": "Delegación de la Federación Luterana Mundial",
-    "en": "To the Delegation of the Lutheran World Federation"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/1/federazione-luterana.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/1/federazione-luterana.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/1/federazione-luterana.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-1-gruppo-hera",
-   "tipo": "encontro",
-   "data": "2026-10-01",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-01T10:00:00.000Z",
-   "titulo": {
-    "pt": "À Delegação do «Grupo Hera»",
-    "es": "Delegación del «Gruppo Hera»",
-    "en": "To the \"Hera Group\" Delegation"
-   },
-   "local": {
-    "pt": "Sala Clementina",
-    "es": "Sala Clementina",
-    "en": "Clementine Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/1/gruppo-hera.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/1/gruppo-hera.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/1/gruppo-hera.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-1-popesprayer-ottobre",
-   "tipo": "mensagem",
-   "data": "2026-10-01",
-   "horaRoma": "14:00",
-   "inicioUtc": "2026-10-01T12:00:00.000Z",
-   "titulo": {
-    "pt": "Mensagem em vídeo \"Reza com o Papa\" - Outubro 2026: Pela pastoral da saúde mental",
-    "es": "Videomensaje «Reza con el Papa» - Octubre 2026: Por la pastoral de la salud mental",
-    "en": "Video Message ‘Pray with the Pope’ – October 2026: For mental health ministry"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/1/popesprayer-ottobre.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/1/popesprayer-ottobre.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/1/popesprayer-ottobre.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-1-rosario-pace",
-   "tipo": "oracao",
-   "data": "2026-10-01",
-   "horaRoma": "18:00",
-   "inicioUtc": "2026-10-01T16:00:00.000Z",
-   "titulo": {
-    "pt": "Terço com as crianças",
-    "es": "Rosario con los niños",
-    "en": "Rosary with children"
-   },
-   "local": {
-    "pt": "Grutas de Lourdes nos Jardins do Vaticano",
-    "es": "Gruta de Lourdes en los Jardines Vaticanos",
-    "en": "Lourdes Grotto in the Vatican Gardens"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/1/rosario-pace.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/1/rosario-pace.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/1/rosario-pace.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-2-artisti-dce",
-   "tipo": "encontro",
-   "data": "2026-10-02",
-   "horaRoma": "11:30",
-   "inicioUtc": "2026-10-02T09:30:00.000Z",
-   "titulo": {
-    "pt": "Aos artistas participantes no Encontro promovido pelo Dicastério para a Cultura e a Educação",
-    "es": "Audiencia a los artistas y curadores del encuentro «El arte de la posibilidad: tejer juntos», promovido por el Dicasterio para la Cultura y la Educación",
-    "en": "To the Artists participating in the Meeting promoted by the Dicastery for Culture and Education"
-   },
-   "local": {
-    "pt": "Sala do Consistório",
-    "es": "Sala del Consistorio",
-    "en": "Consistory Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/2/artisti-dce.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/2/artisti-dce.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/2/artisti-dce.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-3-campo-santo-teutonico",
-   "tipo": "encontro",
-   "data": "2026-10-03",
-   "horaRoma": "11:45",
-   "inicioUtc": "2026-10-03T09:45:00.000Z",
-   "titulo": {
-    "pt": "À Comunidade do Pontifício Colégio Teutónico de Santa Maria in Campo Santo, por ocasião do 150.º aniversário da sua fundação",
-    "es": "Comunidad del Pontificio Colegio Teutónico de Santa María en Campo Santo, en el 150.º aniversario de su fundación",
-    "en": "Community of the Pontifical Teutonic College of Santa Maria in Campo Santo, on the 150th anniversary of its foundation"
-   },
-   "local": {
-    "pt": "Sala do Consistório",
-    "es": "Sala del Consistorio",
-    "en": "Consistory Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/3/campo-santo-teutonico.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/3/campo-santo-teutonico.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/3/campo-santo-teutonico.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-3-messa-gendarmeria",
-   "tipo": "missa",
-   "data": "2026-10-03",
-   "horaRoma": "17:00",
-   "inicioUtc": "2026-10-03T15:00:00.000Z",
-   "titulo": {
-    "pt": "XXVII Domingo do Tempo Comum – Santa Missa pela Gendarmeria Vaticana",
-    "es": "XXVII domingo del Tiempo Ordinario – Santa Misa para la Gendarmería Vaticana",
-    "en": "27th Sunday in Ordinary Time – Holy Mass for the Vatican Gendarmerie Corps of Vatican City State"
-   },
-   "local": {
-    "pt": "Gruta de Lourdes, Jardins do Vaticano",
-    "es": "Gruta de Lourdes, Jardines Vaticanos",
-    "en": "Lourdes Grotto, Vatican Gardens"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/3/messa-gendarmeria.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/3/messa-gendarmeria.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/3/messa-gendarmeria.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-4-angelus",
-   "tipo": "angelus",
-   "data": "2026-10-04",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-04T10:00:00.000Z",
-   "titulo": {
-    "pt": "Angelus",
-    "es": "Ángelus",
-    "en": "Angelus"
-   },
-   "local": {
-    "pt": "Praça de São Pedro",
-    "es": "Plaza de San Pedro",
-    "en": "St Peter's Square"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/4/angelus.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/4/angelus.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/4/angelus.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-5-dva-adlv",
-   "tipo": "encontro",
-   "data": "2026-10-05",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-05T10:00:00.000Z",
-   "titulo": {
-    "pt": "À Delegação da Associação dos Funcionários Leigos do Vaticano e da Associação das Mulheres no Vaticano",
-    "es": "Delegación de la Asociación de Empleados Laicos Vaticanos y de la Asociación \"Mujeres en el Vaticano\"",
-    "en": "To the Delegation of the Association of Vatican Lay Employees and the Association Women in the Vatican"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/5/dva-adlv.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/5/dva-adlv.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/5/dva-adlv.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-5-sacerdoti-religiose-corea",
-   "tipo": "encontro",
-   "data": "2026-10-05",
-   "horaRoma": "12:30",
-   "inicioUtc": "2026-10-05T10:30:00.000Z",
-   "titulo": {
-    "pt": "Aos sacerdotes e religiosas da Coreia residentes em Roma",
-    "es": "A los sacerdotes y religiosas de Corea residentes en Roma",
-    "en": "To Korean Priests and Religious Women residing in Rome"
-   },
-   "local": {
-    "pt": "Sala Clementina",
-    "es": "Sala Clementina",
-    "en": "Clementine Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/5/sacerdoti-religiose-corea.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/5/sacerdoti-religiose-corea.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/5/sacerdoti-religiose-corea.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-7-patrons-arts",
-   "tipo": "encontro",
-   "data": "2026-10-07",
-   "horaRoma": "08:00",
-   "inicioUtc": "2026-10-07T06:00:00.000Z",
-   "titulo": {
-    "pt": "Encontro com um grupo de «Patrons of the Arts in the Vatican Museums» da Louisiana",
-    "es": "Encuentro con un grupo de «Patrons of the Arts in the Vatican Museums» de Luisiana",
-    "en": "Greeting of His Holiness Pope Leo XIV to the Louisiana Patrons of the Arts in the Vatican Museums"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/7/patrons-arts.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/7/patrons-arts.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/7/patrons-arts.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-7-udienza-generale",
-   "tipo": "audiencia",
-   "data": "2026-10-07",
-   "horaRoma": "10:00",
-   "inicioUtc": "2026-10-07T08:00:00.000Z",
-   "titulo": {
-    "pt": "Audiência Geral",
-    "es": "Audiencia general",
-    "en": "General Audience"
-   },
-   "local": {
-    "pt": "Praça de São Pedro",
-    "es": "Plaza de San Pedro",
-    "en": "Saint Peter's Square"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/7/udienza-generale.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/7/udienza-generale.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/7/udienza-generale.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-7-videomessaggio-gmm",
-   "tipo": "mensagem",
-   "data": "2026-10-07",
-   "horaRoma": "13:00",
-   "inicioUtc": "2026-10-07T11:00:00.000Z",
-   "titulo": {
-    "pt": "Mensagem em vídeo do Santo Padre para o 100º Dia Mundial das Missões [18 de outubro de 2026]",
-    "es": "Videomensaje del Santo Padre con motivo de la 100.ª Jornada Mundial de las Misiones [18 de octubre de 2026]",
-    "en": "Video message of the Holy Father Leo XIV on the occasion of the 100th World Mission Sunday"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/7/videomessaggio-gmm.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/7/videomessaggio-gmm.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/7/videomessaggio-gmm.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-7-anniversario-amoris-laetitia",
-   "tipo": "encontro",
-   "data": "2026-10-07",
-   "horaRoma": "16:00",
-   "inicioUtc": "2026-10-07T14:00:00.000Z",
-   "titulo": {
-    "pt": "Encontro com os Chefes das Igrejas Orientais e os Presidentes das Conferências Episcopais, por ocasião do décimo aniversário da «Amoris laetitia»",
-    "es": "Encuentro con los líderes de las Iglesias orientales y los presidentes de las conferencias episcopales, con motivo del décimo aniversario de «Amoris laetitia»",
-    "en": "Meeting of the Holy Father with the Heads of Eastern Churches and the Presidents of Episcopal Conferences on the occasion of the tenth anniversary of Amoris laetitia"
-   },
-   "local": {
-    "pt": "Sala Paulo VI",
-    "es": "Aula Pablo VI",
-    "en": "Paul VI Audience Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/7/anniversario-amoris-laetitia.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/7/anniversario-amoris-laetitia.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/7/anniversario-amoris-laetitia.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-8-messa-univ-pontificie",
-   "tipo": "missa",
-   "data": "2026-10-08",
-   "horaRoma": "18:00",
-   "inicioUtc": "2026-10-08T16:00:00.000Z",
-   "titulo": {
-    "pt": "Missa para a inauguração do Ano Acadêmico das Universidades Pontifícias",
-    "es": "Santa Misa con motivo de la inauguración del Año Académico de las Universidades Pontificias",
-    "en": "Holy Mass for the Inauguration of the Academic Year of the Pontifical Universities"
-   },
-   "local": {
-    "pt": "Basílica de São Pedro",
-    "es": "Basílica de San Pedro",
-    "en": "St. Peter's Basilica"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/8/messa-univ-pontificie.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/8/messa-univ-pontificie.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/8/messa-univ-pontificie.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-10-sinodo-chiesa-grecomelchita",
-   "tipo": "encontro",
-   "data": "2026-10-10",
-   "horaRoma": "10:00",
-   "inicioUtc": "2026-10-10T08:00:00.000Z",
-   "titulo": {
-    "pt": "Aos participantes no Sínodo da Igreja de Antioquia dos Greco-Melquitas",
-    "es": "Participantes en el Sínodo de los Obispos de la Iglesia greco-melquita",
-    "en": "To the Participants in the Synod of Bishops of the Greek-Melkite Church of Antioch"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/10/sinodo-chiesa-grecomelchita.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/10/sinodo-chiesa-grecomelchita.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/10/sinodo-chiesa-grecomelchita.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-10-direttori-musei",
-   "tipo": "encontro",
-   "data": "2026-10-10",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-10T10:00:00.000Z",
-   "titulo": {
-    "pt": "Aos participantes no Encontro de Diretores de Museus de todo o mundo (Bizot Group)",
-    "es": "Participantes en el Encuentro de Directores de Museos de todo el mundo (Bizot Group)",
-    "en": "To the Participants in the Meeting of Museum Directors from around the world (Bizot Group)"
-   },
-   "local": {
-    "pt": "Sala Clementina",
-    "es": "Sala Clementina",
-    "en": "Clementine Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/10/direttori-musei.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/10/direttori-musei.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/10/direttori-musei.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-11-angelus",
-   "tipo": "angelus",
-   "data": "2026-10-11",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-11T10:00:00.000Z",
-   "titulo": {
-    "pt": "Angelus",
-    "es": "Ángelus",
-    "en": "Angelus"
-   },
-   "local": {
-    "pt": "Praça de São Pedro",
-    "es": "Plaza de San Pedro",
-    "en": "St Peter's Square"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/11/angelus.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/11/angelus.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/11/angelus.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-12-circolo-san-pietro",
-   "tipo": "encontro",
-   "data": "2026-10-12",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-12T10:00:00.000Z",
-   "titulo": {
-    "pt": "Aos sócios do Círculo São Pedro",
-    "es": "Audiencia a los miembros del Círculo de San Pedro",
-    "en": "To the Members of the Circle of St Peter"
-   },
-   "local": {
-    "pt": "Sala da Bênção",
-    "es": "Aula de las Bendiciones",
-    "en": "Hall of Benediction"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/12/circolo-san-pietro.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/12/circolo-san-pietro.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/12/circolo-san-pietro.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-12-lettera-cardinale-re",
-   "tipo": "documento",
-   "data": "2026-10-12",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-12T10:00:00.000Z",
-   "titulo": {
-    "pt": "Carta do Santo Padre ao Cardeal Giovanni Battista Re, Decano emérito do Colégio Cardinalício",
-    "es": "Carta del Santo Padre al cardenal Giovanni Battista Re, decano emérito del Colegio Cardenalicio",
-    "en": "Letter of His Holiness to Cardinal Giovanni Battista Re, Dean Emeritus of the College of Cardinals"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/12/lettera-cardinale-re.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/12/lettera-cardinale-re.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/12/lettera-cardinale-re.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-14-messa-amoris-laetitia",
-   "tipo": "missa",
-   "data": "2026-10-14",
-   "horaRoma": "10:00",
-   "inicioUtc": "2026-10-14T08:00:00.000Z",
-   "titulo": {
-    "pt": "Missa no encerramento do encontro por ocasião do 10.º aniversário da publicação da Exortação Apostólica Amoris laetitia",
-    "es": "Santa Misa al término del encuentro por el décimo aniversario de la publicación de la Exhortación Apostólica Amoris laetitia presidida por S. Em. Rvdma. el Card. Luis Antonio G. Tagle, Decano del Colegio Cardenalicio.",
-    "en": "Holy Mass at the Conclusion of the Meeting marking the 10th Anniversary of the Publication of the Apostolic Exhortation Amoris Laetitia"
-   },
-   "local": {
-    "pt": "Praça de São Pedro",
-    "es": "Plaza de San Pedro",
-    "en": "St. Peter's Square"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/14/messa-amoris-laetitia.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/14/messa-amoris-laetitia.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/14/messa-amoris-laetitia.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-14-messaggio-fine-incontro-amorislaetitia",
-   "tipo": "mensagem",
-   "data": "2026-10-14",
-   "horaRoma": "19:30",
-   "inicioUtc": "2026-10-14T17:30:00.000Z",
-   "titulo": {
-    "pt": "Mensagem do Santo Padre no encerramento do Encontro que marca o 10º aniversário da Amoris laetitia",
-    "es": "Mensaje de Su Santidad León XIV con motivo de la clausura del Encuentro que conmemora el décimo aniversario de Amoris laetitia",
-    "en": "Message of the Holy Father at the conclusion of the Meeting on the occasion of the tenth anniversary of Amoris laetitia"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/14/messaggio-fine-incontro-amorislaetitia.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/14/messaggio-fine-incontro-amorislaetitia.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/14/messaggio-fine-incontro-amorislaetitia.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-16-messaggio-alimentazione",
-   "tipo": "mensagem",
-   "data": "2026-10-16",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-16T10:00:00.000Z",
-   "titulo": {
-    "pt": "Mensagem do Santo Padre para o Dia Mundial da Alimentação 2026",
-    "es": "Mensaje del Santo Padre con ocasión de la Jornada Mundial de la Alimentación 2026",
-    "en": "Message of His Holiness pope Leo XIV for the 2026 World Food Day"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/16/messaggio-alimentazione.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/16/messaggio-alimentazione.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/16/messaggio-alimentazione.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-18-angelus",
-   "tipo": "angelus",
-   "data": "2026-10-18",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-18T10:00:00.000Z",
-   "titulo": {
-    "pt": "Angelus",
-    "es": "Ángelus",
-    "en": "Angelus"
-   },
-   "local": {
-    "pt": "Praça de São Pedro",
-    "es": "Plaza de San Pedro",
-    "en": "St Peter's Square"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/18/angelus.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/18/angelus.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/18/angelus.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-21-convegno-cause-santi",
-   "tipo": "encontro",
-   "data": "2026-10-21",
-   "horaRoma": "09:00",
-   "inicioUtc": "2026-10-21T07:00:00.000Z",
-   "titulo": {
-    "pt": "Aos participantes no Encontro organizado pelo Dicastério para as Causas dos Santos",
-    "es": "Audiencia a los participantes del simposio «La santidad en la historia», organizado por el Dicasterio de las Causas de los Santos",
-    "en": "Participants in the Conference Promoted by the Dicastery for the Causes of Saints"
-   },
-   "local": {
-    "pt": "Sala Clementina",
-    "es": "Sala Clementina",
-    "en": "Clementine Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/21/convegno-cause-santi.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/21/convegno-cause-santi.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/21/convegno-cause-santi.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-21-udienza-generale",
-   "tipo": "audiencia",
-   "data": "2026-10-21",
-   "horaRoma": "10:00",
-   "inicioUtc": "2026-10-21T08:00:00.000Z",
-   "titulo": {
-    "pt": "Audiência Geral",
-    "es": "Audiencia general",
-    "en": "General Audience"
-   },
-   "local": {
-    "pt": "Praça de São Pedro",
-    "es": "Plaza de San Pedro",
-    "en": "Saint Peter's Square"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/21/udienza-generale.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/21/udienza-generale.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/21/udienza-generale.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-22-ajc",
-   "tipo": "encontro",
-   "data": "2026-10-22",
-   "horaRoma": "10:30",
-   "inicioUtc": "2026-10-22T08:30:00.000Z",
-   "titulo": {
-    "pt": "À delegação do American Jewish Committee",
-    "es": "Delegación del Comité Judío Estadounidense (22 de octubre de 2026)",
-    "en": "To the Delegation of the American Jewish Committee"
-   },
-   "local": {
-    "pt": "Sala do Consistório",
-    "es": "Sala del Consistorio",
-    "en": "Consistory Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/22/ajc.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/22/ajc.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/22/ajc.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-22-pastorale-scolastica-universitaria",
-   "tipo": "encontro",
-   "data": "2026-10-22",
-   "horaRoma": "11:00",
-   "inicioUtc": "2026-10-22T09:00:00.000Z",
-   "titulo": {
-    "pt": "Aos participantes no Congresso Internacional sobre Pastoral Escolar e Universitária",
-    "es": "Participantes en el Congreso Internacional sobre pastoral escolar y universitaria",
-    "en": "To the Participants in the International Congress on the Pastoral Care of Schools and Universities"
-   },
-   "local": {
-    "pt": "Sala Paulo VI",
-    "es": "Aula Pablo VI",
-    "en": "Paul VI Audience Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/22/pastorale-scolastica-universitaria.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/22/pastorale-scolastica-universitaria.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/22/pastorale-scolastica-universitaria.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-22-venite-ad-me",
-   "tipo": "documento",
-   "data": "2026-10-22",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-22T10:00:00.000Z",
-   "titulo": {
-    "pt": "Venite ad me . Considerações sobre a transmissão da fé em uma mudança de época [Dicastério para a Doutrina da Fé]",
-    "es": "Venite ad me . Consideraciones sobre la transmisión de la fe en el cambio de época [Dicasterio para la Doctrina de la Fe]",
-    "en": "Venite ad me . Considerations on the Transmission of the Faith in an Epochal Change [Dicastery for the Doctrine of the Faith]"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/vatican/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/22/venite-ad-me.html",
-    "es": "https://www.vatican.va/content/vatican/es/events/event.dir.html/content/vaticanevents/es/2026/10/22/venite-ad-me.html",
-    "en": "https://www.vatican.va/content/vatican/en/events/event.dir.html/content/vaticanevents/en/2026/10/22/venite-ad-me.html"
-   },
-   "papa": "vatican"
-  },
-  {
-   "id": "2026-10-22-videomessaggio-iscrizioni-gmg",
-   "tipo": "mensagem",
-   "data": "2026-10-22",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-22T10:00:00.000Z",
-   "titulo": {
-    "pt": "Mensagem em vídeo do Santo Padre por ocasião da abertura das inscrições para participar na Jornada Mundial da Juventude de Seul 2027",
-    "es": "Videomensaje del Santo Padre con motivo de la apertura de las inscripciones para participar en la Jornada Mundial de la Juventud de Seúl 2027",
-    "en": "Video Message of His Holiness Pope Leo XIV Invitation to Register for World Youth Day Seoul 2027"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/22/videomessaggio-iscrizioni-gmg.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/22/videomessaggio-iscrizioni-gmg.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/22/videomessaggio-iscrizioni-gmg.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-23-congresso-pug",
-   "tipo": "encontro",
-   "data": "2026-10-23",
-   "horaRoma": "09:30",
-   "inicioUtc": "2026-10-23T07:30:00.000Z",
-   "titulo": {
-    "pt": "Aos participantes no Congresso Internacional organizado pela Pontifícia Universidade Gregoriana",
-    "es": "Audiencia a los participantes en el Congreso Internacional con motivo del 150.º aniversario de la Facultad de Derecho Canónico de la Pontificia Universidad Gregoriana",
-    "en": "To Participants in the International Congress Promoted by the Pontifical Gregorian University"
-   },
-   "local": {
-    "pt": "Sala Clementina",
-    "es": "Sala Clementina",
-    "en": "Clementine Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/23/congresso-pug.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/23/congresso-pug.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/23/congresso-pug.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-24-incontro-jyic-2026",
-   "tipo": "encontro",
-   "data": "2026-10-24",
-   "horaRoma": "11:15",
-   "inicioUtc": "2026-10-24T09:15:00.000Z",
-   "titulo": {
-    "pt": "Aos participantes no Encontro organizado pela «Jesus Youth International Conference 2026»",
-    "es": "Participantes en el Encuentro promovido por «Jesus Youth International Conference 2026»",
-    "en": "Participants in the Meeting Promoted by the “Jesus Youth International Conference 2026”"
-   },
-   "local": {
-    "pt": "Sala Paulo VI",
-    "es": "Aula Pablo VI",
-    "en": "Paul VI Audience Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/24/incontro-jyic-2026.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/24/incontro-jyic-2026.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/24/incontro-jyic-2026.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-25-angelus",
-   "tipo": "angelus",
-   "data": "2026-10-25",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-25T11:00:00.000Z",
-   "titulo": {
-    "pt": "Angelus",
-    "es": "Ángelus",
-    "en": "Angelus"
-   },
-   "local": {
-    "pt": "Praça de São Pedro",
-    "es": "Plaza de San Pedro",
-    "en": "St Peter's Square"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/25/angelus.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/25/angelus.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/25/angelus.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-26-capitolo-sdc",
-   "tipo": "encontro",
-   "data": "2026-10-26",
-   "horaRoma": "11:45",
-   "inicioUtc": "2026-10-26T10:45:00.000Z",
-   "titulo": {
-    "pt": "Participantes no Capítulo Geral das Irmãs da Caridade de Jeanne-Antide Thouret",
-    "es": "Audiencia a las delegadas del Capítulo General electivo de las Hermanas de la Caridad de Santa Juana Antida Thouret",
-    "en": "Delegates of the General Chapter of the Sisters of Charity of Saint Jeanne-Antide Thouret"
-   },
-   "local": {
-    "pt": "Sala do Consistório",
-    "es": "Sala del Consistorio",
-    "en": "Consistory Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/26/capitolo-sdc.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/26/capitolo-sdc.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/26/capitolo-sdc.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-27-videomessaggio-assisi",
-   "tipo": "mensagem",
-   "data": "2026-10-27",
-   "horaRoma": "16:00",
-   "inicioUtc": "2026-10-27T15:00:00.000Z",
-   "titulo": {
-    "pt": "Mensagem em vídeo do Santo Padre aos participantes no Encontro Internacional “Paz desarmada e desarmante” (Assis)",
-    "es": "Videomensaje del Santo Padre a los participantes en el Encuentro Internacional “Paz desarmada y desarmante” (Asís)",
-    "en": "Video Message of His Holiness Pope Leo XIV to the Participants in the International Meeting “Unarmed and Disarming Peace”"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/27/videomessaggio-assisi.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/27/videomessaggio-assisi.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/27/videomessaggio-assisi.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-28-dirigenti-mercedes",
-   "tipo": "encontro",
-   "data": "2026-10-28",
-   "horaRoma": "09:00",
-   "inicioUtc": "2026-10-28T08:00:00.000Z",
-   "titulo": {
-    "pt": "Aos dirigentes da Mercedes-Benz",
-    "es": "Audiencia a los directivos de Mercedes-Benz",
-    "en": "To the executives of Mercedes-Benz"
-   },
-   "local": {
-    "pt": "&quot;Auletta&quot; da Sala Paulo VI",
-    "es": "Salita del Aula Pablo VI",
-    "en": "Room adjacent to Paul VI Audience Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/28/dirigenti-mercedes.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/28/dirigenti-mercedes.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/28/dirigenti-mercedes.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-28-udienza-generale",
-   "tipo": "audiencia",
-   "data": "2026-10-28",
-   "horaRoma": "10:00",
-   "inicioUtc": "2026-10-28T09:00:00.000Z",
-   "titulo": {
-    "pt": "Audiência Geral",
-    "es": "Audiencia general",
-    "en": "General Audience"
-   },
-   "local": {
-    "pt": "Praça de São Pedro",
-    "es": "Plaza de San Pedro",
-    "en": "Saint Peter's Square"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/28/udienza-generale.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/28/udienza-generale.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/28/udienza-generale.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-28-notificazione5nov",
-   "tipo": "missa",
-   "data": "2026-10-28",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-28T11:00:00.000Z",
-   "titulo": {
-    "pt": "Notificação: Santa Missa em sufrágio dos cardeais e bispos falecidos durante o ano [5 de novembro de 2026]",
-    "es": "Notificación: Santa Misa en sufragio de los cardenales y obispos fallecidos durante el año [5 de noviembre de 2026]",
-    "en": "Notification: Holy Mass for the Repose of the Souls of Cardinals and Bishops Who Have Died During the Year [5 November 2026]"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/vatican/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/28/notificazione5nov.html",
-    "es": "https://www.vatican.va/content/vatican/es/events/event.dir.html/content/vaticanevents/es/2026/10/28/notificazione5nov.html",
-    "en": "https://www.vatican.va/content/vatican/en/events/event.dir.html/content/vaticanevents/en/2026/10/28/notificazione5nov.html"
-   },
-   "papa": "vatican"
-  },
-  {
-   "id": "2026-10-30-incontro-pav",
-   "tipo": "encontro",
-   "data": "2026-10-30",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-30T11:00:00.000Z",
-   "titulo": {
-    "pt": "Aos participantes no encontro promovido pela Pontifícia Academia para a Vida",
-    "es": "Audiencia a los participantes en el encuentro promovido por la Pontificia Academia para la Vida",
-    "en": "To the Participants in the Meeting Promoted by the Pontifical Academy for Life"
-   },
-   "local": {
-    "pt": "Sala do Consistório",
-    "es": "Sala del Consistorio",
-    "en": "Consistory Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/30/incontro-pav.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/30/incontro-pav.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/30/incontro-pav.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-31-comuni-sisma",
-   "tipo": "encontro",
-   "data": "2026-10-31",
-   "horaRoma": "10:30",
-   "inicioUtc": "2026-10-31T09:30:00.000Z",
-   "titulo": {
-    "pt": "Às delegações dos municípios afetados por sismos na região central de Itália",
-    "es": "Delegaciones de los municipios afectados por los terremotos en el centro de Italia",
-    "en": "To the delegations of the municipalities affected by seismic events in central Italy"
-   },
-   "local": {
-    "pt": "Sala Clementina",
-    "es": "Sala Clementina",
-    "en": "Clementine Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/31/comuni-sisma.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/31/comuni-sisma.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/31/comuni-sisma.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-31-villanova-university-notredame",
-   "tipo": "encontro",
-   "data": "2026-10-31",
-   "horaRoma": "12:00",
-   "inicioUtc": "2026-10-31T11:00:00.000Z",
-   "titulo": {
-    "pt": "Às delegações da «Villanova University» e da «University of Notre Dame»",
-    "es": "Delegaciones de la «Universidad de Villanova» y de la «Universidad de Notre Dame»",
-    "en": "To a Pilgrimage from Villanova University and the University of Notre Dame"
-   },
-   "local": {
-    "pt": "Sala Paulo VI",
-    "es": "Aula Pablo VI",
-    "en": "Paul VI Audience Hall"
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/31/villanova-university-notredame.html",
-    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/10/31/villanova-university-notredame.html",
-    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/10/31/villanova-university-notredame.html"
-   },
-   "papa": "leo-xiv"
-  },
-  {
-   "id": "2026-10-31-messale-uruguay-argentina-peru",
-   "tipo": "viagem",
-   "data": "2026-10-31",
-   "dataFim": "2026-11-17",
-   "horaRoma": null,
-   "inicioUtc": null,
-   "titulo": {
-    "pt": "Missal para a Viagem Apostólica do Santo Padre ao Uruguai, à Argentina e ao Peru [6-17 de novembro de 2026]",
-    "es": "Misal para el Viaje apostólico del Santo Padre a Uruguay, Argentina y Perú [6-17 de noviembre de 2026]",
-    "en": "Missal for the Apostolic Journey of His Holiness Pope Leo XIV to Uruguay, Argentina and Peru [6–17 November 2026]"
-   },
-   "local": {
-    "pt": null,
-    "es": null,
-    "en": null
-   },
-   "link": {
-    "pt": "https://www.vatican.va/content/vatican/pt/events/event.dir.html/content/vaticanevents/pt/2026/10/31/messale-uruguay-argentina-peru.html",
-    "es": "https://www.vatican.va/content/vatican/es/events/event.dir.html/content/vaticanevents/es/2026/10/31/messale-uruguay-argentina-peru.html",
-    "en": "https://www.vatican.va/content/vatican/en/events/event.dir.html/content/vaticanevents/en/2026/10/31/messale-uruguay-argentina-peru.html"
-   },
-   "papa": "vatican"
-  },
   {
    "id": "2026-11-1-angelus",
    "tipo": "angelus",
@@ -3397,6 +2430,98 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/27/udienza-generale.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/1/27/udienza-generale.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/1/27/udienza-generale.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2027-2-3-udienza-generale",
+   "tipo": "audiencia",
+   "data": "2027-02-03",
+   "horaRoma": "10:00",
+   "inicioUtc": "2027-02-03T09:00:00.000Z",
+   "titulo": {
+    "pt": "Audiência Geral",
+    "es": "Audiencia general",
+    "en": "General Audience"
+   },
+   "local": {
+    "pt": null,
+    "es": "h.",
+    "en": "at  a.m"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/2/3/udienza-generale.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/2/3/udienza-generale.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/2/3/udienza-generale.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2027-2-6-pontificio-seminario-maggiore",
+   "tipo": "encontro",
+   "data": "2027-02-06",
+   "horaRoma": "16:00",
+   "inicioUtc": "2027-02-06T15:00:00.000Z",
+   "titulo": {
+    "pt": "Encontro do Santo Padre com os seminaristas do Pontifício Seminário Romano Maior",
+    "es": "Encuentro del Santo Padre con los seminaristas del Pontificio Seminario Romano Mayor",
+    "en": "Meeting of the Holy Father with the Seminarians of the Pontifical Roman Major Seminary"
+   },
+   "local": {
+    "pt": "Pontifício Seminário Romano Maior, Praça de São João de Latrão",
+    "es": "Pontificio Seminario Romano Mayor, Piazza San Giovanni in Laterano",
+    "en": "Pontifical Roman Major Seminary"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/2/6/pontificio-seminario-maggiore.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/2/6/pontificio-seminario-maggiore.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/2/6/pontificio-seminario-maggiore.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2027-2-10-udienza-generale",
+   "tipo": "audiencia",
+   "data": "2027-02-10",
+   "horaRoma": "10:00",
+   "inicioUtc": "2027-02-10T09:00:00.000Z",
+   "titulo": {
+    "pt": "Audiência Geral",
+    "es": "Audiencia general",
+    "en": "General Audience"
+   },
+   "local": {
+    "pt": null,
+    "es": "h.",
+    "en": "at  a.m"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/2/10/udienza-generale.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/2/10/udienza-generale.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/2/10/udienza-generale.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2027-2-24-udienza-generale",
+   "tipo": "audiencia",
+   "data": "2027-02-24",
+   "horaRoma": "10:00",
+   "inicioUtc": "2027-02-24T09:00:00.000Z",
+   "titulo": {
+    "pt": "Audiência Geral",
+    "es": "Audiencia general",
+    "en": "Gneeral Audience"
+   },
+   "local": {
+    "pt": null,
+    "es": "h.",
+    "en": "at  a.m"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/2/24/udienza-generale.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/2/24/udienza-generale.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/2/24/udienza-generale.html"
    },
    "papa": "leo-xiv"
   }
