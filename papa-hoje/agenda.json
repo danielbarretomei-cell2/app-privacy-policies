@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-02T02:12:18.921Z",
+ "geradoEm": "2026-12-02T10:57:09.315Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -1887,6 +1887,29 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/1/popesprayer-dicembre.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/1/popesprayer-dicembre.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/1/popesprayer-dicembre.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-2-summit-nobel",
+   "tipo": "encontro",
+   "data": "2026-12-02",
+   "horaRoma": "09:00",
+   "inicioUtc": "2026-12-02T08:00:00.000Z",
+   "titulo": {
+    "pt": "Aos participantes na Cimeira dos Prémios Nobel da Paz",
+    "es": "Participantes en la Cumbre de los Premios Nobel de la Paz",
+    "en": "To the participants of the Nobel Peace Prize Summit"
+   },
+   "local": {
+    "pt": "Sala Clementina",
+    "es": "Sala Clementina",
+    "en": "Clementine Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/2/summit-nobel.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/2/summit-nobel.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/2/summit-nobel.html"
    },
    "papa": "leo-xiv"
   },
