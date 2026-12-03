@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-02T10:57:09.315Z",
+ "geradoEm": "2026-12-03T15:06:39.692Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -1935,6 +1935,98 @@
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/2/udienza-generale.html"
    },
    "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-3-ambasciatori",
+   "tipo": "outro",
+   "data": "2026-12-03",
+   "horaRoma": "09:00",
+   "inicioUtc": "2026-12-03T08:00:00.000Z",
+   "titulo": {
+    "pt": "Apresentação das Cartas credenciais dos Embaixadores da Guiné-Bissau, da Noruega, da Estónia, do Botsuana e das Ilhas Marshall",
+    "es": "Presentación de las cartas credenciales de los embajadores de Guinea-Bissau, Noruega, Estonia, Botsuana y las Islas Marshall",
+    "en": "Presentation of the Letters of Credence by the Ambassadors of Guinea-Bissau, Norway, Estonia, Botswana and the Marshall Islands"
+   },
+   "local": {
+    "pt": "Sala Clementina",
+    "es": "Sala Clementina",
+    "en": "Clementine Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/3/ambasciatori.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/3/ambasciatori.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/3/ambasciatori.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-3-fcje",
+   "tipo": "encontro",
+   "data": "2026-12-03",
+   "horaRoma": "11:15",
+   "inicioUtc": "2026-12-03T10:15:00.000Z",
+   "titulo": {
+    "pt": "À Delegação da \"Federación de Comunidades Judías de España\"",
+    "es": "A la delegación de la \"Federación de Comunidades Judías de España\"",
+    "en": "To the delegation of \"Federación de Comunidades Judías de España\""
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/3/fcje.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/3/fcje.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/3/fcje.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-3-umec",
+   "tipo": "encontro",
+   "data": "2026-12-03",
+   "horaRoma": "11:45",
+   "inicioUtc": "2026-12-03T10:45:00.000Z",
+   "titulo": {
+    "pt": "Participantes no Congresso da União Mundial dos Professores Católicos (UMEC)",
+    "es": "Participantes en el Congreso de la Unión Mundial de Profesores Católicos (UMEC)",
+    "en": "Participants in the Congress of the World Union of Catholic Teachers (UMEC)"
+   },
+   "local": {
+    "pt": "Sala do Consistório",
+    "es": "Sala del Consistoro",
+    "en": "Consistory Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/3/umec.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/3/umec.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/3/umec.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-3-notificazione-tempo-natale",
+   "tipo": "outro",
+   "data": "2026-12-03",
+   "horaRoma": "12:00",
+   "inicioUtc": "2026-12-03T11:00:00.000Z",
+   "titulo": {
+    "pt": "Notificação: Celebrações Litúrgicas do Tempo de Natal 2026-2027 presididas pelo Papa Leão XIV",
+    "es": "Notificación: Celebraciones litúrgicas del tiempo de Navidad 2026-2027 presididas por el Santo Padre León XIV",
+    "en": "Notification: Liturgical celebrations of the Christmas Season 2026–2027 presided over by the Holy Father Leo XIV"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/vatican/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/3/notificazione-tempo-natale.html",
+    "es": "https://www.vatican.va/content/vatican/es/events/event.dir.html/content/vaticanevents/es/2026/12/3/notificazione-tempo-natale.html",
+    "en": "https://www.vatican.va/content/vatican/en/events/event.dir.html/content/vaticanevents/en/2026/12/3/notificazione-tempo-natale.html"
+   },
+   "papa": "vatican"
   },
   {
    "id": "2026-12-6-angelus",
