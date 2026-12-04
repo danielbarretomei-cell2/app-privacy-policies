@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T14:44:38.935Z",
+ "geradoEm": "2026-12-04T20:55:10.995Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -1968,7 +1968,7 @@
    "titulo": {
     "pt": "À Delegação da \"Federación de Comunidades Judías de España\"",
     "es": "A la delegación de la \"Federación de Comunidades Judías de España\"",
-    "en": "To the delegation of \"Federación de Comunidades Judías de España\""
+    "en": "To a delegation from the \"Federación de Comunidades Judías de España\""
    },
    "local": {
     "pt": null,
@@ -2155,9 +2155,9 @@
     "en": "General Audience"
    },
    "local": {
-    "pt": null,
-    "es": "h.",
-    "en": "at  a.m."
+    "pt": "Sala Paulo VI",
+    "es": "Aula Pablo VI",
+    "en": "Paul VI Audience Hall"
    },
    "link": {
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/9/udienza-generale.html",
@@ -2522,6 +2522,23 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/6/epifania.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/1/6/epifania.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/1/6/epifania.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2027-1-6-angelus",
+   "tipo": "angelus",
+   "data": "2027-01-06",
+   "horaRoma": "12:00",
+   "inicioUtc": "2027-01-06T11:00:00.000Z",
+   "titulo": {
+    "pt": "Angelus"
+   },
+   "local": {
+    "pt": "Praça de São Pedro"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/6/angelus.html"
    },
    "papa": "leo-xiv"
   },
