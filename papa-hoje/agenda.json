@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-05T15:32:45.028Z",
+ "geradoEm": "2026-12-05T20:34:27.772Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -1874,12 +1874,15 @@
    "horaRoma": "12:00",
    "inicioUtc": "2026-12-01T11:00:00.000Z",
    "titulo": {
+    "es": "Declaración «Gravis vulneris» del Dicasterio para la Doctrina de la Fe, reunido en Sesión Ordinaria, sobre las consecuencias de las consagraciones episcopales conferidas en la Fraternidad Sacerdotal San Pío X el 1 de julio de 2026",
     "en": "Declaration “Gravis vulneris” of the Dicastery for the Doctrine of the Faith, meeting in Ordinary Session, concerning the consequences of the episcopal consecrations conferred within the Priestly Fraternity of Saint Pius X on 1 July 2026"
    },
    "local": {
+    "es": null,
     "en": null
    },
    "link": {
+    "es": "https://www.vatican.va/content/vatican/es/events/event.dir.html/content/vaticanevents/es/2026/12/1/gravis-vulneris.html",
     "en": "https://www.vatican.va/content/vatican/en/events/event.dir.html/content/vaticanevents/en/2026/12/1/gravis-vulneris.html"
    },
    "papa": "vatican"
