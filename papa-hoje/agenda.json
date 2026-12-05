@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-04T20:55:10.995Z",
+ "geradoEm": "2026-12-05T15:32:45.028Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -1868,6 +1868,23 @@
    "papa": "leo-xiv"
   },
   {
+   "id": "2026-12-1-gravis-vulneris",
+   "tipo": "outro",
+   "data": "2026-12-01",
+   "horaRoma": "12:00",
+   "inicioUtc": "2026-12-01T11:00:00.000Z",
+   "titulo": {
+    "en": "Declaration “Gravis vulneris” of the Dicastery for the Doctrine of the Faith, meeting in Ordinary Session, concerning the consequences of the episcopal consecrations conferred within the Priestly Fraternity of Saint Pius X on 1 July 2026"
+   },
+   "local": {
+    "en": null
+   },
+   "link": {
+    "en": "https://www.vatican.va/content/vatican/en/events/event.dir.html/content/vaticanevents/en/2026/12/1/gravis-vulneris.html"
+   },
+   "papa": "vatican"
+  },
+  {
    "id": "2026-12-1-popesprayer-dicembre",
    "tipo": "mensagem",
    "data": "2026-12-01",
@@ -2027,6 +2044,29 @@
     "en": "https://www.vatican.va/content/vatican/en/events/event.dir.html/content/vaticanevents/en/2026/12/3/notificazione-tempo-natale.html"
    },
    "papa": "vatican"
+  },
+  {
+   "id": "2026-12-5-promotori-artisti-concerto",
+   "tipo": "outro",
+   "data": "2026-12-05",
+   "horaRoma": "11:00",
+   "inicioUtc": "2026-12-05T10:00:00.000Z",
+   "titulo": {
+    "pt": "Promotores e Artistas do Concerto com os Pobres",
+    "es": "Promotores y artistas del Concierto con los Pobres",
+    "en": "To Promoters and Artists of the “Concert with the Poor”"
+   },
+   "local": {
+    "pt": "Sala Clementina",
+    "es": "Sala Clementina",
+    "en": "Clementine Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/5/promotori-artisti-concerto.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/5/promotori-artisti-concerto.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/5/promotori-artisti-concerto.html"
+   },
+   "papa": "leo-xiv"
   },
   {
    "id": "2026-12-5-concerto",
