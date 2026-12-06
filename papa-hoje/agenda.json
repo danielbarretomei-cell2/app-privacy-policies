@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-05T20:34:27.772Z",
+ "geradoEm": "2026-12-06T15:36:12.830Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2137,6 +2137,29 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/6/parrocchia-sant-eligio.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/6/parrocchia-sant-eligio.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/6/parrocchia-sant-eligio.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-7-delegazioni-presepe-albero",
+   "tipo": "encontro",
+   "data": "2026-12-07",
+   "horaRoma": "11:30",
+   "inicioUtc": "2026-12-07T10:30:00.000Z",
+   "titulo": {
+    "pt": "Às delegações dos doadores da árvore de Natal e do presépio na Praça de São Pedro e na Sala Paulo VI",
+    "es": "A las Delegaciones de los Donantes del Árbol de Navidad y del Belén en la Plaza de San Pedro y en el Aula Pablo VI.",
+    "en": "To the Donor Delegations of the Christmas Tree and Nativity Scene in St. Peter’s Square and the Paul VI Audience Hall"
+   },
+   "local": {
+    "pt": "Sala Paulo VI",
+    "es": "Aula Pablo VI",
+    "en": "Paul VI Audience Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/7/delegazioni-presepe-albero.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/7/delegazioni-presepe-albero.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/7/delegazioni-presepe-albero.html"
    },
    "papa": "leo-xiv"
   },
