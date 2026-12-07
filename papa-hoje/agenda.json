@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-06T20:36:08.365Z",
+ "geradoEm": "2026-12-07T19:08:32.932Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2141,6 +2141,52 @@
    "papa": "leo-xiv"
   },
   {
+   "id": "2026-12-7-leaders-paix",
+   "tipo": "encontro",
+   "data": "2026-12-07",
+   "horaRoma": "10:00",
+   "inicioUtc": "2026-12-07T09:00:00.000Z",
+   "titulo": {
+    "pt": "À Delegação de «Leaders pour la Paix»",
+    "es": "Delegación de «Leaders pour la Paix»",
+    "en": "Delegation of “Leaders pour la Paix”"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/7/leaders-paix.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/7/leaders-paix.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/7/leaders-paix.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-7-pont-coll-irl-scoz-beda",
+   "tipo": "encontro",
+   "data": "2026-12-07",
+   "horaRoma": "11:00",
+   "inicioUtc": "2026-12-07T10:00:00.000Z",
+   "titulo": {
+    "pt": "À Comunidade dos Colégios Pontifícios Irlandês, Escocês e Beda",
+    "es": "Comunidad de los Colegios Pontificios de Irlanda, Escocia y Beda",
+    "en": "Community of the Pontifical Irish, Scottish and Beda Colleges"
+   },
+   "local": {
+    "pt": "Sala Clementina",
+    "es": "Sala Clementina",
+    "en": "Clementine Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/7/pont-coll-irl-scoz-beda.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/7/pont-coll-irl-scoz-beda.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/7/pont-coll-irl-scoz-beda.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
    "id": "2026-12-7-delegazioni-presepe-albero",
    "tipo": "encontro",
    "data": "2026-12-07",
@@ -2160,6 +2206,26 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/7/delegazioni-presepe-albero.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/7/delegazioni-presepe-albero.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/7/delegazioni-presepe-albero.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-7-messaggio-parolin-humanity-war",
+   "tipo": "mensagem",
+   "data": "2026-12-07",
+   "horaRoma": null,
+   "inicioUtc": null,
+   "titulo": {
+    "pt": "Mensagem do Santo Padre, assinada pelo Cardeal Secretário de Estado, aos participantes na Conferência de Alto Nível «Humanity in War»",
+    "es": "Mensaje del Santo Padre, firmado por el Cardenal Secretario de Estado, dirigido a los participantes en la conferencia de alto nivel «Humanity in War»"
+   },
+   "local": {
+    "pt": null,
+    "es": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/7/messaggio-parolin-humanity-war.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/7/messaggio-parolin-humanity-war.html"
    },
    "papa": "leo-xiv"
   },
