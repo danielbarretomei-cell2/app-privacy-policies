@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-07T19:08:32.932Z",
+ "geradoEm": "2026-12-09T11:30:53.942Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2261,7 +2261,7 @@
    "titulo": {
     "pt": "Imaculada Conceição da Bem-Aventurada Virgem Maria - Ato de veneração à Imaculada",
     "es": "Acto de veneración a la Inmaculada en la Plaza de España",
-    "en": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary – Act of Veneration to the Immaculate Conception at the Spanish Steps"
+    "en": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary – Act of Veneration to the Immaculate Conception"
    },
    "local": {
     "pt": "Praça Espanha, Roma",
@@ -2272,6 +2272,46 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/8/immacolata.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/8/immacolata.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/8/immacolata.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-8-mostra-100-presepi-vaticano",
+   "tipo": "encontro",
+   "data": "2026-12-08",
+   "horaRoma": "17:00",
+   "inicioUtc": "2026-12-08T16:00:00.000Z",
+   "titulo": {
+    "pt": "Visita à exposição «100 Presépios no Vaticano»",
+    "en": "Visit to the \"100 Nativity Scenes in the Vatican\" Exhibition"
+   },
+   "local": {
+    "pt": "Colunata na Praça São Pedro",
+    "en": "St. Peter's Square - Colonnade"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/8/mostra-100-presepi-vaticano.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/8/mostra-100-presepi-vaticano.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-9-diritto-privato",
+   "tipo": "outro",
+   "data": "2026-12-09",
+   "horaRoma": "09:00",
+   "inicioUtc": "2026-12-09T08:00:00.000Z",
+   "titulo": {
+    "pt": "Delegação do Instituto Internacional para a Unificação do Direito Privado (UNIDROIT)",
+    "en": "Delegation of the International Institute for the Unification of Private Law (UNIDROIT)"
+   },
+   "local": {
+    "pt": "Sala Clementina",
+    "en": "Clementine Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/9/diritto-privato.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/9/diritto-privato.html"
    },
    "papa": "leo-xiv"
   },
