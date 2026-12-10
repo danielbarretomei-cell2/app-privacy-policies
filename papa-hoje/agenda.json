@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-09T20:46:44.417Z",
+ "geradoEm": "2026-12-10T03:10:11.258Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2713,13 +2713,16 @@
    "horaRoma": "12:00",
    "inicioUtc": "2027-01-06T11:00:00.000Z",
    "titulo": {
-    "pt": "Angelus"
+    "pt": "Angelus",
+    "es": "Ángelus"
    },
    "local": {
-    "pt": "Praça de São Pedro"
+    "pt": "Praça de São Pedro",
+    "es": "Plaza de San Pedro"
    },
    "link": {
-    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/6/angelus.html"
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/6/angelus.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/1/6/angelus.html"
    },
    "papa": "leo-xiv"
   },
