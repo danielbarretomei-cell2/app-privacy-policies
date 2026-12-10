@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T03:10:11.258Z",
+ "geradoEm": "2026-12-10T22:31:52.005Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2348,6 +2348,98 @@
    "papa": "leo-xiv"
   },
   {
+   "id": "2026-12-10-calciatori",
+   "tipo": "outro",
+   "data": "2026-12-10",
+   "horaRoma": "11:10",
+   "inicioUtc": "2026-12-10T10:10:00.000Z",
+   "titulo": {
+    "pt": "Dirigentes e jogadores das equipas de futebol da Roma e da Lazio",
+    "es": "Directivos y futbolistas de los equipos de fútbol de la Roma y la Lazio",
+    "en": "Executives and Players of the AS Roma and SS Lazio Football Teams"
+   },
+   "local": {
+    "pt": "Sala Clementina",
+    "es": "Sala Clementina",
+    "en": "Clementine Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/10/calciatori.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/10/calciatori.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/10/calciatori.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-10-giuristi-cattolici",
+   "tipo": "outro",
+   "data": "2026-12-10",
+   "horaRoma": "12:00",
+   "inicioUtc": "2026-12-10T11:00:00.000Z",
+   "titulo": {
+    "pt": "Membros da União dos Juristas Católicos Italianos",
+    "es": "Miembros de la Unión de Juristas Católicos Italianos",
+    "en": "Members of the Italian Union of Catholic Jurists"
+   },
+   "local": {
+    "pt": "Sala da Bênção",
+    "es": "Sala de la Bendición",
+    "en": "Hall of Benediction"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/10/giuristi-cattolici.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/10/giuristi-cattolici.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/10/giuristi-cattolici.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-10-lettera-resoconto-amoris-laetitia",
+   "tipo": "documento",
+   "data": "2026-12-10",
+   "horaRoma": "12:01",
+   "inicioUtc": "2026-12-10T11:01:00.000Z",
+   "titulo": {
+    "pt": "Carta do Papa Leão XIV na apresentação do Relatório de síntese do Encontro por ocasião do 10º aniversário da Amoris laetitia",
+    "es": "Carta del Santo Padre León XIV presentando el “Informe de síntesis” del Encuentro con motivo del 10.º aniversario de Amoris laetitia",
+    "en": "Letter of His Holiness Presenting the Summary Report of the Meeting Marking the Tenth Anniversary of Amoris Laetitia"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/10/lettera-resoconto-amoris-laetitia.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/10/lettera-resoconto-amoris-laetitia.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/10/lettera-resoconto-amoris-laetitia.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-12-sacerdoti-italiani",
+   "tipo": "encontro",
+   "data": "2026-12-12",
+   "horaRoma": "09:30",
+   "inicioUtc": "2026-12-12T08:30:00.000Z",
+   "titulo": {
+    "pt": "Encontro com o clero italiano",
+    "es": "Encuentro con el clero italiano",
+    "en": "Meeting with the Italian Clergy"
+   },
+   "local": {
+    "pt": "Basílica de São Pedro",
+    "es": "Basílica de San Pedro",
+    "en": "St. Peter’s Basilica"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/12/sacerdoti-italiani.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/12/sacerdoti-italiani.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/12/sacerdoti-italiani.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
    "id": "2026-12-12-messa-guadalupe",
    "tipo": "missa",
    "data": "2026-12-12",
@@ -2428,9 +2520,9 @@
     "en": "General Audience"
    },
    "local": {
-    "pt": null,
-    "es": "h.",
-    "en": "at  a.m."
+    "pt": "Sala Paulo VI",
+    "es": "Aula Pablo VI",
+    "en": "Paul VI Audience Hall"
    },
    "link": {
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/16/udienza-generale.html",
