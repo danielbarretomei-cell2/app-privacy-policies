@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-10T22:31:52.005Z",
+ "geradoEm": "2026-12-11T23:21:49.271Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2413,6 +2413,75 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/10/lettera-resoconto-amoris-laetitia.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/10/lettera-resoconto-amoris-laetitia.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/10/lettera-resoconto-amoris-laetitia.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-11-artisti",
+   "tipo": "outro",
+   "data": "2026-12-11",
+   "horaRoma": "10:15",
+   "inicioUtc": "2026-12-11T09:15:00.000Z",
+   "titulo": {
+    "pt": "Artistas do «Concerto de Natal no Vaticano»",
+    "es": "Artistas del «Concierto de Navidad en el Vaticano»",
+    "en": "Artists performing at the “Christmas Concert in the Vatican”"
+   },
+   "local": {
+    "pt": "Sala do Consistório",
+    "es": "Sala del Consistorio",
+    "en": "Consistory Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/11/artisti.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/11/artisti.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/11/artisti.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-11-tutela-minori",
+   "tipo": "encontro",
+   "data": "2026-12-11",
+   "horaRoma": "10:45",
+   "inicioUtc": "2026-12-11T09:45:00.000Z",
+   "titulo": {
+    "pt": "Aos participantes no II Encontro sobre a prevenção dos abusos na vida consagrada, promovido pela Pontifícia Comissão para a Tutela dos Menores",
+    "es": "Participantes en el II Encuentro sobre la prevención de los abusos en la vida consagrada, promovido por la Comisión Pontificia para la Protección de los Menores y de los Adultos Vulnerables",
+    "en": "Participants in the Second Annual Encounter on Abuse Prevention in Consecrated Life, promoted by the Pontifical Commission for the Protection of Minors"
+   },
+   "local": {
+    "pt": "Sala Clementina",
+    "es": "Sala Clementina",
+    "en": "Clementine Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/11/tutela-minori.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/11/tutela-minori.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/11/tutela-minori.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-11-apicoltori",
+   "tipo": "outro",
+   "data": "2026-12-11",
+   "horaRoma": "11:30",
+   "inicioUtc": "2026-12-11T10:30:00.000Z",
+   "titulo": {
+    "pt": "Membros da Associação Europeia de Apicultores",
+    "es": "Miembros de la Asociación Europea de Apicultores",
+    "en": "Members of the European Beekeepers Association"
+   },
+   "local": {
+    "pt": "Basílica de São Pedro",
+    "es": "Basílica de San Pedro",
+    "en": "St Peter's Basilica"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/11/apicoltori.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/11/apicoltori.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/11/apicoltori.html"
    },
    "papa": "leo-xiv"
   },
