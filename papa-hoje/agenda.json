@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-15T01:29:01.559Z",
+ "geradoEm": "2026-12-15T10:07:30.961Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2608,8 +2608,8 @@
    "inicioUtc": "2026-12-14T17:00:00.000Z",
    "titulo": {
     "pt": "Concerto de Natal em honra e na presença do Santo Padre Leão XIV, oferecido pela Academia Nacional de Santa Cecília e pelo Dicastério para a Cultura e a Educação da Santa Sé",
-    "es": "Concierto de Navidad en honor y en presencia del Santo Padre León XIV",
-    "en": "Christmas concert in honor of and in the presence of the Holy Father, Pope Leo XIV, presented by the Accademia Nazionale di Santa Cecilia and the Holy See’s Dicastery for Culture and Education"
+    "es": "Concierto de Navidad en honor del Santo Padre León XIV",
+    "en": "Christmas concert in honor of the Holy Father"
    },
    "local": {
     "pt": "Sala Paulo VI",
