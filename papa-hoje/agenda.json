@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-15T10:07:30.961Z",
+ "geradoEm": "2026-12-16T02:15:42.882Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2620,6 +2620,29 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/14/concerto.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/14/concerto.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/14/concerto.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-15-messaggio-pace",
+   "tipo": "mensagem",
+   "data": "2026-12-15",
+   "horaRoma": "12:00",
+   "inicioUtc": "2026-12-15T11:00:00.000Z",
+   "titulo": {
+    "pt": "Mensagem do Santo Padre para o LX Dia Mundial da Paz 2027",
+    "es": "Mensaje del Santo Padre con motivo de la LX Jornada Mundial de la Paz 2027",
+    "en": "Message of the Holy Father Leo XIV for the 60th World Day of Peace [1 January 2027]"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/15/messaggio-pace.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/15/messaggio-pace.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/15/messaggio-pace.html"
    },
    "papa": "leo-xiv"
   },
