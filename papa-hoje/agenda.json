@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-19T17:09:24.477Z",
+ "geradoEm": "2026-12-20T21:40:00.171Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2781,6 +2781,52 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/20/parrocchia-san-robertobellarmino.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/20/parrocchia-san-robertobellarmino.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/20/parrocchia-san-robertobellarmino.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-21-curia-romana",
+   "tipo": "outro",
+   "data": "2026-12-21",
+   "horaRoma": "09:30",
+   "inicioUtc": "2026-12-21T08:30:00.000Z",
+   "titulo": {
+    "pt": "Saudações de Boas Festas à Cúria Romana",
+    "es": "Felicitaciones a la Curia Romana",
+    "en": "Christmas Greetings of the Roman Curia"
+   },
+   "local": {
+    "pt": ", sala da Bênção",
+    "es": "Aula de las Bendiciones",
+    "en": "Hall of Benediction"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/21/curia-romana.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/21/curia-romana.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/21/curia-romana.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-21-auguri-dipendenti",
+   "tipo": "outro",
+   "data": "2026-12-21",
+   "horaRoma": "10:30",
+   "inicioUtc": "2026-12-21T09:30:00.000Z",
+   "titulo": {
+    "pt": "Saudações de Boas Festas aos Funcionários do Estado da Cidade do Vaticano",
+    "es": "Felicitaciones de los empleados del Estado de la Ciudad del Vaticano",
+    "en": "SCV Employees’ Christmas Greetings"
+   },
+   "local": {
+    "pt": "Sala Paulo VI",
+    "es": "Aula Pablo VI",
+    "en": "Paul VI Audience Hall"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/21/auguri-dipendenti.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/21/auguri-dipendenti.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/21/auguri-dipendenti.html"
    },
    "papa": "leo-xiv"
   },
