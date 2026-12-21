@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-20T21:40:00.171Z",
+ "geradoEm": "2026-12-21T15:01:44.557Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2793,7 +2793,7 @@
    "titulo": {
     "pt": "Saudações de Boas Festas à Cúria Romana",
     "es": "Felicitaciones a la Curia Romana",
-    "en": "Christmas Greetings of the Roman Curia"
+    "en": "Audience with the Roman Curia on the occasion of the Christmas greetings"
    },
    "local": {
     "pt": ", sala da Bênção",
@@ -2816,7 +2816,7 @@
    "titulo": {
     "pt": "Saudações de Boas Festas aos Funcionários do Estado da Cidade do Vaticano",
     "es": "Felicitaciones de los empleados del Estado de la Ciudad del Vaticano",
-    "en": "SCV Employees’ Christmas Greetings"
+    "en": "Audience with the employees of the Holy See and the Governorate of Vatican City State on the occasion of the Christmas greetings"
    },
    "local": {
     "pt": "Sala Paulo VI",
@@ -2907,12 +2907,12 @@
    "inicioUtc": "2026-12-25T11:00:00.000Z",
    "titulo": {
     "pt": "Natal do Senhor - Mensagem Urbi et Orbi",
-    "es": "Natividad del Señor - Bendición Urbi et Orbi",
+    "es": "Natividad del Señor - Bendición \"Urbi et Orbi\"",
     "en": "Solemnity of the Nativity of the Lord - \"Urbi et Orbi\" blessing"
    },
    "local": {
     "pt": "Balcão central da Basílica Vaticana",
-    "es": "Balcón central de la Basílica de San Pedro",
+    "es": "Logia central de la Basílica de San Pedro",
     "en": "Central Loggia of the Vatican Basilica"
    },
    "link": {
