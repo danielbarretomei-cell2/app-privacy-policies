@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-21T15:01:44.557Z",
+ "geradoEm": "2026-12-22T13:55:05.213Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2831,6 +2831,29 @@
    "papa": "leo-xiv"
   },
   {
+   "id": "2026-12-22-chirografo",
+   "tipo": "outro",
+   "data": "2026-12-22",
+   "horaRoma": "12:00",
+   "inicioUtc": "2026-12-22T11:00:00.000Z",
+   "titulo": {
+    "pt": "Quirógrafo do Sumo Pontífice para o novo Estatuto e à revitalização da Academia Pontifícia das Ciências e da Academia Pontifícia das Ciências Sociais",
+    "es": "Quirógrafo del Sumo Pontífice para el nuevo Estatuto y el relanziamento de la Pontificia Academia de las Ciencias y de las Ciencias Sociales",
+    "en": "Chirograph of the Supreme Pontiff on the new statutes and the relaunch of the Pontifical Academy of Sciences and Social Sciences"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/22/chirografo.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/22/chirografo.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/22/chirografo.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
    "id": "2026-12-23-udienza-generale",
    "tipo": "audiencia",
    "data": "2026-12-23",
@@ -2873,6 +2896,29 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/24/messa-notte-natale.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/24/messa-notte-natale.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/24/messa-notte-natale.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-24-natale-2026",
+   "tipo": "outro",
+   "data": "2026-12-24",
+   "horaRoma": null,
+   "inicioUtc": null,
+   "titulo": {
+    "pt": "Natale 2026",
+    "es": "Natale 2026",
+    "en": "Christmas 2026"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/24/natale-2026.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/24/natale-2026.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/24/natale-2026.html"
    },
    "papa": "leo-xiv"
   },
@@ -2929,12 +2975,18 @@
    "horaRoma": "12:00",
    "inicioUtc": "2026-12-26T11:00:00.000Z",
    "titulo": {
+    "pt": "Angelus",
+    "es": "Ángelus",
     "en": "Angelus"
    },
    "local": {
+    "pt": "Praça de São Pedro",
+    "es": "Plaza de San Pedro",
     "en": "St Peter's Square"
    },
    "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/26/angelus.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/26/angelus.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/26/angelus.html"
    },
    "papa": "leo-xiv"
