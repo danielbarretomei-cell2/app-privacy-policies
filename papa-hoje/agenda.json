@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-27T13:06:21.760Z",
+ "geradoEm": "2026-12-28T16:28:46.721Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -3011,6 +3011,29 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/27/angelus.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/27/angelus.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/27/angelus.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-28-messaggio-taize",
+   "tipo": "mensagem",
+   "data": "2026-12-28",
+   "horaRoma": "12:00",
+   "inicioUtc": "2026-12-28T11:00:00.000Z",
+   "titulo": {
+    "pt": "Mensagem do Santo Padre, assinada pelo Cardeal Secretário de Estado, para o 49.º Encontro Europeu da Juventude organizado pela Comunidade de Taizé em Łódź, Polônia [28 de dezembro de 2026 – 1.º de janeiro de 2027]",
+    "es": "Mensaje del Santo Padre firmado por el Cardenal Secretario de Estado, con ocasión del 49.º Encuentro Europeo de Jóvenes organizado por la Comunidad de Taizé en París [28 de diciembre de 2026 - 1 de enero de 2027]",
+    "en": "Message of the Holy Father, signed by the Cardinal Secretary of State, for the 49th European Meeting of Young People organized by the Taizé Community in Łódź, Poland [28 December 2026 – 1 January 2027]"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/28/messaggio-taize.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/28/messaggio-taize.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/28/messaggio-taize.html"
    },
    "papa": "leo-xiv"
   },
