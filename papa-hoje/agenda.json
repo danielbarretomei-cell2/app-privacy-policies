@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-28T16:28:46.721Z",
+ "geradoEm": "2026-12-29T14:56:36.394Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -3038,6 +3038,29 @@
    "papa": "leo-xiv"
   },
   {
+   "id": "2026-12-29-notificazione30dic",
+   "tipo": "outro",
+   "data": "2026-12-29",
+   "horaRoma": "12:00",
+   "inicioUtc": "2026-12-29T11:00:00.000Z",
+   "titulo": {
+    "pt": "Notificação: Esequie del Signor Cardinale Julián Herranz [30 de dezembro de 2026]",
+    "es": "Notificación: Funeral del cardenal Julián Herranz [30 de diciembre de 2026]",
+    "en": "Notification: Funeral of His Eminence Cardinal Julián Herranz [30 December 2026]"
+   },
+   "local": {
+    "pt": null,
+    "es": null,
+    "en": null
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/vatican/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/29/notificazione30dic.html",
+    "es": "https://www.vatican.va/content/vatican/es/events/event.dir.html/content/vaticanevents/es/2026/12/29/notificazione30dic.html",
+    "en": "https://www.vatican.va/content/vatican/en/events/event.dir.html/content/vaticanevents/en/2026/12/29/notificazione30dic.html"
+   },
+   "papa": "vatican"
+  },
+  {
    "id": "2026-12-30-udienza-generale",
    "tipo": "audiencia",
    "data": "2026-12-30",
@@ -3049,14 +3072,37 @@
     "en": "General Audience"
    },
    "local": {
-    "pt": null,
-    "es": "h.",
-    "en": "at  a.m."
+    "pt": "Sala Paulo VI",
+    "es": "Aula Pablo VI",
+    "en": "Paul VI Audience Hall"
    },
    "link": {
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/30/udienza-generale.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/30/udienza-generale.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/30/udienza-generale.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2026-12-30-esequie-cardinale-herranz",
+   "tipo": "outro",
+   "data": "2026-12-30",
+   "horaRoma": "16:00",
+   "inicioUtc": "2026-12-30T15:00:00.000Z",
+   "titulo": {
+    "pt": "Capela Papal para as Exéquias do Cardeal Julián Herranz",
+    "es": "Capilla Papal para las exequias del señor cardenal Julián Herranz",
+    "en": "Papal Mass for the Funeral Rites of His Eminence Cardinal Julián Herranz"
+   },
+   "local": {
+    "pt": "Altar da Cátedra da Basílica de São Pedro",
+    "es": "Altar de la Cátedra de la Basílica de San Pedro",
+    "en": "Altar of the Chair of St Peter’s Basilica  p.m."
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2026/12/30/esequie-cardinale-herranz.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2026/12/30/esequie-cardinale-herranz.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2026/12/30/esequie-cardinale-herranz.html"
    },
    "papa": "leo-xiv"
   },
@@ -3103,6 +3149,29 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/1/madre-di-dio.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/1/1/madre-di-dio.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/1/1/madre-di-dio.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2027-1-1-angelus",
+   "tipo": "angelus",
+   "data": "2027-01-01",
+   "horaRoma": "12:00",
+   "inicioUtc": "2027-01-01T11:00:00.000Z",
+   "titulo": {
+    "pt": "Angelus",
+    "es": "Ángelus, 1.º de enero de 2027, Solemnidad de Santa María, Madre de Dios",
+    "en": "Angelus"
+   },
+   "local": {
+    "pt": "Praça de São Pedro",
+    "es": "Plaza de San Pedro",
+    "en": "St. Peter’s Square"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/1/angelus.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/1/1/angelus.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/1/1/angelus.html"
    },
    "papa": "leo-xiv"
   },
