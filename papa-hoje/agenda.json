@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-29T14:56:36.394Z",
+ "geradoEm": "2026-12-30T14:13:01.641Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -2906,8 +2906,8 @@
    "horaRoma": null,
    "inicioUtc": null,
    "titulo": {
-    "pt": "Natale 2026",
-    "es": "Natale 2026",
+    "pt": "Natal 2026",
+    "es": "Navidad 2026",
     "en": "Christmas 2026"
    },
    "local": {
