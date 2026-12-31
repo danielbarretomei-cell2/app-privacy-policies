@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-30T14:13:01.641Z",
+ "geradoEm": "2026-12-31T14:25:16.325Z",
  "fonte": "vatican.va (calendário público de eventos)",
  "meses": [
   "2026-11",
@@ -3172,6 +3172,29 @@
     "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/1/angelus.html",
     "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/1/1/angelus.html",
     "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/1/1/angelus.html"
+   },
+   "papa": "leo-xiv"
+  },
+  {
+   "id": "2027-1-3-angelus",
+   "tipo": "angelus",
+   "data": "2027-01-03",
+   "horaRoma": "12:00",
+   "inicioUtc": "2027-01-03T11:00:00.000Z",
+   "titulo": {
+    "pt": "Angelus",
+    "es": "Ángelus",
+    "en": "Angelus"
+   },
+   "local": {
+    "pt": "Praça de São Pedro",
+    "es": "Plaza de San Pedro",
+    "en": "St. Peter’s Square"
+   },
+   "link": {
+    "pt": "https://www.vatican.va/content/leo-xiv/pt/events/event.dir.html/content/vaticanevents/pt/2027/1/3/angelus.html",
+    "es": "https://www.vatican.va/content/leo-xiv/es/events/event.dir.html/content/vaticanevents/es/2027/1/3/angelus.html",
+    "en": "https://www.vatican.va/content/leo-xiv/en/events/event.dir.html/content/vaticanevents/en/2027/1/3/angelus.html"
    },
    "papa": "leo-xiv"
   },
